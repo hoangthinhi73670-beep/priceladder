@@ -33,5 +33,27 @@
       "price history tools",
       "discount code guide"
     ]
+  },
+  {
+    "slug": "appliance-comparisons",
+    "name": "Appliance Comparisons",
+    "keywords": [
+      "washing machine comparison",
+      "fridge freezer comparison",
+      "dishwasher comparison",
+      "vacuum comparison guide",
+      "appliance brand comparison"
+    ]
+  },
+  {
+    "slug": "buying-mistakes",
+    "name": "Buying Mistakes",
+    "keywords": [
+      "common buying mistakes",
+      "overpaying for gadgets",
+      "marketing traps to avoid",
+      "impulse buying guide",
+      "warranty buying mistakes"
+    ]
   }
 ]

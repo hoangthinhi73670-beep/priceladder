@@ -32,6 +32,18 @@ export const siteConfig: SiteConfig = {
       slug: 'deal-alerts',
       description: 'Deals & Price Tracking articles and buying advice',
     },
+    {
+      id: 'category-4',
+      name: 'Appliance Comparisons',
+      slug: 'appliance-comparisons',
+      description: 'Appliance Comparisons articles and buying advice',
+    },
+    {
+      id: 'category-5',
+      name: 'Buying Mistakes',
+      slug: 'buying-mistakes',
+      description: 'Buying Mistakes articles and buying advice',
+    },
   ],
 };
 
