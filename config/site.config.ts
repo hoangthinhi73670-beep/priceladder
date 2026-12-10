@@ -1,0 +1,36 @@
+/**
+ * 网站配置（由 new-site.mjs 生成，可随时手动调整）
+ */
+
+import { SiteConfig } from '@/types/article';
+
+export const siteConfig: SiteConfig = {
+  name: 'Price Ladder',
+
+  description: 'Side-by-side price comparisons, value analysis and honest buying guides from Price Ladder.',
+
+  url: process.env.NEXT_PUBLIC_SITE_URL || 'https://priceladder.co.uk',
+
+  contactEmail: 'contact@example.com',
+
+  categories: [
+    {
+      id: 'category-1',
+      name: 'Price Comparisons',
+      slug: 'price-comparisons',
+      description: 'Price Comparisons articles and buying advice',
+    },
+    {
+      id: 'category-2',
+      name: 'Buying Guides',
+      slug: 'buying-guides',
+      description: 'Buying Guides articles and buying advice',
+    },
+    {
+      id: 'category-3',
+      name: 'Deals & Price Tracking',
+      slug: 'deal-alerts',
+      description: 'Deals & Price Tracking articles and buying advice',
+    },
+  ],
+};
