@@ -1,36 +1,38 @@
 [
   {
-    "slug": "example-review-premium-product-x",
-    "title": "Example Review: Premium Product X Hands-On Test",
-    "date": "2026-01-15",
-    "category": "reviews",
+    "slug": "best-value-robot-vacuums",
+    "title": "Best Value Robot Vacuums: Clean More, Spend Less",
+    "date": "2026-12-08",
+    "category": "price-comparisons",
     "tags": [
-      "review",
-      "example",
-      "template"
+      "robot vacuum",
+      "comparison",
+      "value",
+      "appliances"
     ],
-    "author": "Editorial Team",
-    "featuredImage": "",
-    "excerpt": "A complete example review article demonstrating the template's frontmatter fields, rating badge, price display and pinned carousel placement.",
-    "content": "# Example Review: Premium Product X Hands-On Test\n\nThis is a **pinned example article**. Articles with `pinned: true` appear in the homepage hero carousel first. Copy this file, change the frontmatter values, and you have a new published article.\n\n## Why Trust Our Reviews\n\nOur testing process covers four dimensions:\n\n- **Performance** — lab-tested under standardized conditions\n- **Build quality** — 30-day continuous use assessment\n- **Value** — compared against 5 competitors in the same price bracket\n- **Support** — warranty and after-sales responsiveness\n\n> Tip: blockquotes, tables, and lists are all styled by the built-in typography system.\n\n## Spec Comparison\n\n| Parameter | Product X | Competitor A | Competitor B |\n|-----------|-----------|--------------|--------------|\n| Weight | 1.2 kg | 1.4 kg | 0.9 kg |\n| Battery life | 12 h | 10 h | 8 h |\n| Warranty | 2 years | 1 year | 2 years |\n| Price | $299 | $349 | $259 |\n\n## Who Should Buy It\n\n**Recommended for:** enthusiasts who need top-tier performance and don't mind paying a premium.\n\n**Skip it if:** you only use it occasionally — Competitor B offers 80% of the performance at a lower price.\n\n## Verdict\n\nProduct X earns its price with excellent performance and a two-year warranty. [Check current price here](https://example.com/affiliate-link) — this is where your affiliate link goes.\n\n*Rating: 4.7/5 — update the `rating` field in frontmatter to change the star badge.*",
-    "rating": 4.7,
-    "price": "$299",
+    "author": "Price Ladder Analysts",
+    "featuredImage": "https://images.unsplash.com/photo-1674027392887-751d6396b710?ixid=M3w5MTI3MjB8MHwxfHNlYXJjaHwxfHxvbmxpbmUlMjBzaG9wcGluZyUyMGNhcnR8ZW58MHwwfHx8MTc5NjkxNzQxNXww&ixlib=rb-4.1.0&w=1600&q=80&auto=format&fit=crop",
+    "excerpt": "Robot vacuums finally crossed the value line — but the mid-range is where it happened. Our comparison of what £250-400 actually buys versus the £800+ flagships.",
+    "content": "# Best Value Robot Vacuums: Clean More, Spend Less\n\nThe robot vacuum market has split into a £1,000+ flagship class and a mid-range that quietly learned all the flagship tricks. The value maths has never been better — if you buy in the right band.\n\n## What Actually Matters in a Robot Vacuum\n\n| Feature | Worth paying for? |\n|---|---|\n| Lidar navigation (methodical rows) | **Yes** — the difference between cleaning and wandering |\n| Auto-empty base | **Yes** — it's the feature that keeps people actually using it |\n| Mopping | Half — decent as a wipe, useless as a wash |\n| Obstacle avoidance (cables, socks) | **Yes** at mid-tier; flagship-level AI mostly adds floor识别 |\n| Voice/app integrations | No — every app does scheduling |\n\n## The Price-Band Reality\n\n**£150–250:** random-navigation units that bounce around like early screensavers. Fine for a single hard-floored room. Frustrating beyond that.\n\n**£250–450:** the value sweet spot. Lidar mapping, app zonation, auto-empty bases appearing, real suction. This band now cleans 90% as well as flagships.\n\n**£500–800:** better obstacle avoidance, fancier mopping. Worth it for pet-heavy households.\n\n**£800+:** AI obstacle recognition, self-washing mop stations. Genuine engineering, niche value.\n\n## The Ownership Costs Nobody Prices In\n\n- **Consumables:** brushes, filters, bags for the emptying base — budget £30–50/year\n- **Battery replacement** around year 3 on cheaper units (~£40)\n- Proprietary bags vs washable bases — check before buying, not after\n\n## Our Verdict\n\nFor hard floors and short-pile carpet in a normal home: a £300-400 lidar unit with an auto-empty base delivers the flagship experience for a third of the price. Flagships justify themselves only in obstacle-dense, pet-heavy homes where avoidance failures cost you interventions daily.\n\nRobot vacuums are now a solved problem in the mid-range — which is exactly why this category tops our value rankings this year. Full model teardowns with dustbin measurements and decibel testing are coming.\n\n---\n\n*Cover photo: Photo by Growtika on Unsplash*",
+    "rating": 4.4,
+    "price": "from £249",
     "pinned": true
   },
   {
-    "slug": "example-buying-guide-first-product",
-    "title": "Example Buying Guide: How to Choose Your First Product",
-    "date": "2026-01-16",
-    "category": "guides",
+    "slug": "how-to-track-prices-buy-right-time",
+    "title": "How to Track Prices and Buy at the Right Time",
+    "date": "2026-12-09",
+    "category": "buying-guides",
     "tags": [
-      "buying-guide",
-      "beginner",
-      "example"
+      "price tracking",
+      "buying guide",
+      "deals",
+      "strategy"
     ],
-    "author": "Editorial Team",
-    "featuredImage": "",
-    "excerpt": "A walkthrough of a standard buying guide structure: needs analysis, budget tiers, feature checklist, and final recommendations.",
-    "content": "# Example Buying Guide: How to Choose Your First Product\n\nBuying guides target readers early in the purchase funnel. A proven structure:\n\n## 1. Define Your Needs\n\nAnswer three questions before comparing anything:\n\n1. **What problem are you solving?** Write it down in one sentence.\n2. **How often will you use it?** Daily use justifies a higher budget.\n3. **What's your hard budget cap?** Include accessories and consumables.\n\n## 2. Know the Three Price Tiers\n\n- **Budget ($50–100):** reliable basics, fewer convenience features\n- **Mid-range ($100–300):** best value for most buyers\n- **Premium ($300+):** marginal gains, better build and support\n\n## 3. The Feature Checklist\n\nRate each candidate on the features that actually matter to you:\n\n| Feature | Must-have? | Product X | Product Y |\n|---------|-----------|-----------|-----------|\n| Fast charging | Yes | ✅ | ✅ |\n| App control | Nice to have | ✅ | ❌ |\n| Offline mode | Yes | ❌ | ✅ |\n\n## 4. Final Recommendation\n\nGive one clear pick per budget tier, then link to your full reviews:\n\n- Best overall: [Product X review](/article/example-review-premium-product-x)\n- Best budget: your pick here\n- Best premium: your pick here\n\n---\n\nDuplicate this file as a starting point for every new guide.",
+    "author": "Price Ladder Analysts",
+    "featuredImage": "https://images.unsplash.com/photo-1557821552-17105176677c?ixid=M3w5MTI3MjB8MHwxfHNlYXJjaHwyfHxvbmxpbmUlMjBzaG9wcGluZyUyMGNhcnR8ZW58MHwwfHx8MTc5NjkxNzQxNXww&ixlib=rb-4.1.0&w=1600&q=80&auto=format&fit=crop",
+    "excerpt": "The complete price-tracking toolkit: history tools that reveal fake sales, the seasonal calendar for major categories, and the three-question test before any big purchase.",
+    "content": "# How to Track Prices and Buy at the Right Time\n\nEvery \"50% OFF\" sticker tells you the price fell from a number that never really existed. Price tracking turns marketing fiction back into arithmetic — and it takes about five minutes per purchase to work.\n\n## The Toolkit\n\n1. **Price-history sites** (camelcamelcamel and equivalents) — type in the product, see its actual 12-month chart. The median price is the true price; anything at or below it is a real deal.\n2. **Basket-watching** — add the item to your account at 2–3 retailers and let their abandonment emails work for you instead of against you.\n3. **Alerts on the history tools** — set a target at \"all-time low\" and let the internet wait in line for you.\n\n## The Pattern Every Chart Shows\n\nBig-ticket items follow the calendar more than the market:\n\n| Category | Genuine low season |\n|---|---|\n| TVs | Jan–Feb (post-holiday), Black Friday |\n| Laptops | Back-to-school, late-cycle clearances |\n| Appliances | Spring (new models land), Black Friday |\n| Furniture | January + July sales |\n| Outdoor/garden | September–October |\n\nBuying off-season isn't patience for its own sake — it's buying the same product after the demand premium expires.\n\n## The Three-Question Test Before Any Purchase Over £200\n\n1. **Is this the lowest price this item has been in 90 days?** (Check the history chart — no guessing.)\n2. **Is this the model I want, or the model priced to move?** Retailers discount last year's stock hardest; sometimes that's fine, sometimes it's a trap.\n3. **Will this exist cheaper in 30 days if I wait?** If a new generation launches imminently, current prices will fall the day it does. If not, the 90-day low is your signal.\n\n## The Discipline Part\n\nThe point of tracking is not to buy more cheaply — it's to *decide* deliberately. An untracked \"deal\" is just a purchase with a story attached. A tracked purchase is one you can name the price logic for.\n\nFive minutes with a price-history chart beats a hundred hours of deal-hunting instinct. Set the alert, close the tab, and let the right price come to you.\n\n---\n\n*Cover photo: Photo by Bruno Kelzer on Unsplash*",
     "pinned": false
   }
 ]
