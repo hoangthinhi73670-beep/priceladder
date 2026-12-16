@@ -8,7 +8,7 @@ date: "2026-12-08"
 tags: ["robot vacuum", "comparison", "value", "appliances"]
 rating: 4.4
 price: "from £249"
-featuredImage: "https://images.unsplash.com/photo-1674027392887-751d6396b710?ixid=M3w5MTI3MjB8MHwxfHNlYXJjaHwxfHxvbmxpbmUlMjBzaG9wcGluZyUyMGNhcnR8ZW58MHwwfHx8MTc5NjkxNzQxNXww&ixlib=rb-4.1.0&w=1600&q=80&auto=format&fit=crop"
+featuredImage: "https://img.theweeklyfind.site/articles/price-comparisons/seed_01bb5e223e.jpg"
 pinned: true
 ---
 

@@ -6,7 +6,7 @@ category: "buying-mistakes"
 author: "Price Ladder Analysts"
 date: "2026-12-02"
 tags: ["mistakes", "psychology", "guide"]
-featuredImage: "https://images.unsplash.com/photo-1740803292374-1b167c1558b1?ixid=M3w5MTI3MjB8MHwxfHNlYXJjaHwyfHxraXRjaGVuJTIwYXBwbGlhbmNlcyUyMHN0b3JlfGVufDB8MHx8fDE3OTY5MjE5MTV8MA&ixlib=rb-4.1.0&w=1600&q=80&auto=format&fit=crop"
+featuredImage: "https://img.theweeklyfind.site/articles/buying-mistakes/seed_3c6a30ca43.jpg"
 ---
 
 # The Six Buying Mistakes That Cost the Most

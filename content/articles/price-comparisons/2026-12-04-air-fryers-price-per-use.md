@@ -8,7 +8,7 @@ date: "2026-12-04"
 tags: ["air fryer", "kitchen", "value", "comparison"]
 rating: 4.2
 price: "from £39"
-featuredImage: "https://images.unsplash.com/photo-1719945421298-f03d3d80c3e1?ixid=M3w5MTI3MjB8MHwxfHNlYXJjaHwyfHxzbWFydHBob25lJTIwcHJpY2UlMjBzaG9wcGluZ3xlbnwwfDB8fHwxNzk2OTE4OTUyfDA&ixlib=rb-4.1.0&w=1600&q=80&auto=format&fit=crop"
+featuredImage: "https://img.theweeklyfind.site/articles/price-comparisons/seed_4748a13138.jpg"
 ---
 
 # Air Fryers Compared: Price-per-Use Analysis

@@ -8,7 +8,7 @@ date: "2026-12-06"
 tags: ["coffee", "machines", "value", "comparison"]
 rating: 4.1
 price: "from £25"
-featuredImage: "https://images.unsplash.com/photo-1560209617-059c0bd661ba?ixid=M3w5MTI3MjB8MHwxfHNlYXJjaHw0fHxzbWFydHBob25lJTIwcHJpY2UlMjBzaG9wcGluZ3xlbnwwfDB8fHwxNzk2OTE4OTUyfDA&ixlib=rb-4.1.0&w=1600&q=80&auto=format&fit=crop"
+featuredImage: "https://img.theweeklyfind.site/articles/price-comparisons/seed_298753986b.jpg"
 ---
 
 # Budget Coffee Machines: Value Per Cup Compared
