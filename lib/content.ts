@@ -18,6 +18,8 @@ export interface Article {
   featuredImage: string;
   excerpt: string;
   content: string;
+  rating?: number;
+  price?: string;
   pinned?: boolean;
 }
 

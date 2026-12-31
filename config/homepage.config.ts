@@ -23,8 +23,8 @@ export const homepageConfig = {
   },
 
   categoryMapping: {
-    destinations: ["price","comparison"],
-    guides: ["buying","guide","deal"],
+    destinations: ["price","comparison","appliance","best-value"],
+    guides: ["buying","guide","smart-shopping"],
   },
 
   autoDetection: {
@@ -41,9 +41,9 @@ export const homepageConfig = {
     featuredEyebrow: 'Value',
     featuredTitle: 'Best Value Picks',
 
-    destinationsEyebrow: 'Ranked',
-    destinationsTitle: 'Price Comparisons',
-    destinationsSubtitle: 'Products ranked by value, not hype',
+    destinationsEyebrow: 'Head-to-Head',
+    destinationsTitle: 'Side-by-Side Comparisons',
+    destinationsSubtitle: 'Products tested on value, performance and running costs',
 
     guidesEyebrow: 'Decide',
     guidesTitle: 'Buying Guides',
