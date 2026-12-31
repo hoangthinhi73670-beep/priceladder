@@ -1,0 +1,72 @@
+{
+  "market": "UK",
+  "industry": "home appliances and consumer electronics",
+  "rss_sources": [
+    "https://www.cnet.com/rss/news/",
+    "https://www.digitaltrends.com/feed/",
+    "https://www.techradar.com/rss",
+    "https://www.idealhome.co.uk/feed"
+  ],
+  "categories": [
+    {
+      "slug": "best-value-picks",
+      "name": "Best Value Picks",
+      "keywords": [
+        "best value kitchen appliances",
+        "best budget washing machine",
+        "best energy efficient appliances",
+        "best value vacuum cleaner",
+        "best mid-range dishwasher",
+        "best affordable fridge freezer"
+      ]
+    },
+    {
+      "slug": "price-comparisons",
+      "name": "Head-to-Head Comparisons",
+      "keywords": [
+        "brand vs brand appliance comparison",
+        "budget vs premium appliance",
+        "old vs new model comparison",
+        "which appliance is worth the money",
+        "side by side vacuum comparison",
+        "cheap vs expensive TV comparison"
+      ]
+    },
+    {
+      "slug": "buying-guides",
+      "name": "Buying Guides",
+      "keywords": [
+        "appliance buying guide",
+        "how to choose a washing machine",
+        "energy rating explained",
+        "is extended warranty worth it",
+        "common buying mistakes to avoid",
+        "spec jargon explained appliances"
+      ]
+    },
+    {
+      "slug": "appliance-comparisons",
+      "name": "Appliance Comparisons",
+      "keywords": [
+        "washing machine comparison",
+        "fridge freezer comparison",
+        "dishwasher comparison",
+        "vacuum comparison guide",
+        "appliance brand comparison",
+        "kitchen appliance face-off"
+      ]
+    },
+    {
+      "slug": "smart-shopping",
+      "name": "Smart Shopping",
+      "keywords": [
+        "price per use explained",
+        "when to buy appliances for best price",
+        "hidden ownership costs",
+        "running cost calculator guide",
+        "refurbished vs new appliances",
+        "warranty vs repair costs"
+      ]
+    }
+  ]
+}
